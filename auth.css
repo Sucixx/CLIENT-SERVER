@@ -24,9 +24,9 @@ body {
     margin: 0;
     color: var(--ink);
     background:
-        radial-gradient(ellipse at 12% 18%, rgba(226, 116, 84, .16), transparent 28%),
-        radial-gradient(ellipse at 88% 82%, rgba(18, 104, 93, .12), transparent 30%),
-        linear-gradient(135deg, #f8faf7, #e8f1ed);
+        radial-gradient(circle at 12% 12%, rgba(226, 116, 84, .17), transparent 30%),
+        radial-gradient(circle at 88% 88%, rgba(18, 104, 93, .14), transparent 34%),
+        linear-gradient(145deg, #fafcf9 0%, #edf5f1 52%, #e4eeea 100%);
     font-family: "DM Sans", "Segoe UI", sans-serif;
 }
 
@@ -57,23 +57,24 @@ body::after {
 .auth-shell {
     display: grid;
     min-height: 100vh;
-    padding: 38px 20px;
+    padding: 46px 20px;
     place-items: center;
 }
 
 .auth-card {
     width: min(100%, 460px);
-    padding: 40px 44px 30px;
-    border: 1px solid rgba(18, 79, 73, .10);
-    border-radius: 24px;
-    background: rgba(255, 255, 255, .94);
-    box-shadow: 0 28px 80px rgba(18, 59, 53, .12), 0 3px 12px rgba(18, 59, 53, .04);
+    padding: 42px 46px 32px;
+    border: 1px solid rgba(255, 255, 255, .82);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, .89);
+    box-shadow: 0 32px 90px rgba(18, 59, 53, .15), 0 4px 14px rgba(18, 59, 53, .05);
+    backdrop-filter: blur(22px);
     text-align: center;
 }
 
 .auth-card-register {
-    width: min(100%, 500px);
-    padding-top: 32px;
+    width: min(100%, 520px);
+    padding-top: 34px;
 }
 
 .brand-mark {
@@ -146,14 +147,14 @@ h1 {
     height: 46px;
     margin: 0 0 17px;
     padding: 0 13px;
-    border: 1px solid var(--line);
-    border-radius: 11px;
+    border: 1px solid #d4e1dc;
+    border-radius: 12px;
     outline: none;
     background: #ffffff;
     color: var(--ink);
     font: inherit;
     font-size: 14px;
-    transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+    transition: border-color .18s ease, box-shadow .18s ease, background .18s ease, transform .18s ease;
 }
 
 .auth-form select {
@@ -223,7 +224,8 @@ h1 {
 .auth-form input:focus {
     border-color: var(--gold);
     background: #fff;
-    box-shadow: 0 0 0 4px rgba(226, 116, 84, .13);
+    box-shadow: 0 0 0 4px rgba(226, 116, 84, .13), 0 8px 24px rgba(18, 79, 73, .06);
+    transform: translateY(-1px);
 }
 
 .password-field {
@@ -272,7 +274,7 @@ h1 {
     align-items: center;
     justify-content: center;
     border: 0;
-    border-radius: 9px;
+    border-radius: 12px;
     cursor: pointer;
     font: inherit;
     font-size: 14px;
@@ -295,7 +297,7 @@ h1 {
 .button-primary:hover {
     background: #0e403b;
     box-shadow: 0 11px 22px rgba(18, 79, 73, .24);
-    transform: translateY(-1px);
+    transform: translateY(-2px);
 }
 
 .button-primary:focus-visible {
@@ -334,7 +336,7 @@ a:hover {
 .message {
     margin: 0 0 18px;
     padding: 11px 13px;
-    border-radius: 8px;
+    border-radius: 11px;
     font-size: 13px;
     line-height: 1.5;
     text-align: left;
@@ -385,8 +387,8 @@ select:focus-visible {
 
     .auth-card,
     .auth-card-register {
-        padding: 30px 24px 24px;
-        border-radius: 17px;
+        padding: 30px 22px 24px;
+        border-radius: 22px;
     }
 
     .intro {

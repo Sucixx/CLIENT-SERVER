@@ -674,7 +674,7 @@ if ($provinceIsValid) {
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f3f6f2">
     <title><?= escape_html($pageTitle) ?></title>
-    <link rel="stylesheet" href="province.css?v=15">
+    <link rel="stylesheet" href="province.css?v=16">
 </head>
 <body class="province-page">
     <header class="province-header">
