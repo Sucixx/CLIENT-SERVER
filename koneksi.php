@@ -42,11 +42,11 @@ function load_env_file($path)
 
 load_env_file(__DIR__ . '/.env');
 
-$host = getenv('DB_HOST') ?: 'localhost';
-$port = (int) (getenv('DB_PORT') ?: 3306);
-$user = getenv('DB_USER') ?: 'root';
-$password = getenv('DB_PASSWORD') ?: '';
-$database = getenv('DB_NAME') ?: 'budaya_pulihan';
+$host = getenv('DB_HOST') ?: (getenv('MYSQLHOST') ?: 'localhost');
+$port = (int) (getenv('DB_PORT') ?: (getenv('MYSQLPORT') ?: 3306));
+$user = getenv('DB_USER') ?: (getenv('MYSQLUSER') ?: 'root');
+$password = getenv('DB_PASSWORD') ?: (getenv('MYSQLPASSWORD') ?: '');
+$database = getenv('DB_NAME') ?: (getenv('MYSQLDATABASE') ?: 'budaya_pulihan');
 
 $cnn = mysqli_connect($host, $user, $password, $database, $port);
 
