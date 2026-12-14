@@ -131,4 +131,132 @@ WHERE id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sul
   AND nama_alat_musik = 'Kulintang'
   AND deskripsi = 'Xylophone of Minahasan people from North Sulawesi, Indonesia';
 
+-- Add original category illustrations only to records that still have no
+-- verified photo. These are clearly labeled illustrations, not photographs.
+UPDATE alat_musik
+SET gambar = 'assets/images/illustrations/alat-musik.svg'
+WHERE (gambar IS NULL OR TRIM(gambar) = '')
+  AND (
+    (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Gorontalo' LIMIT 1)
+      AND nama_alat_musik IN ('Gambusi', 'Marwas'))
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Jambi' LIMIT 1)
+      AND nama_alat_musik = 'Serangko')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Jawa Barat' LIMIT 1)
+      AND nama_alat_musik = 'Calung')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kalimantan Utara' LIMIT 1)
+      AND nama_alat_musik = 'Babun')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kepulauan Bangka Belitung' LIMIT 1)
+      AND nama_alat_musik = 'Dambus')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Lampung' LIMIT 1)
+      AND nama_alat_musik = 'Gamolan')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Maluku Utara' LIMIT 1)
+      AND nama_alat_musik IN ('Arababu', 'Fu'))
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Nusa Tenggara Timur' LIMIT 1)
+      AND nama_alat_musik = 'Sasando')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Papua Barat Daya' LIMIT 1)
+      AND nama_alat_musik = 'Krombi')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Riau' LIMIT 1)
+      AND nama_alat_musik = 'Gambus Melayu')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Selatan' LIMIT 1)
+      AND nama_alat_musik = 'Keso')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Utara' LIMIT 1)
+      AND nama_alat_musik = 'Kulintang')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sumatera Utara' LIMIT 1)
+      AND nama_alat_musik = 'Aramba')
+  );
+
+UPDATE makanan_khas
+SET gambar = 'assets/images/illustrations/makanan-khas.svg'
+WHERE (gambar IS NULL OR TRIM(gambar) = '')
+  AND (
+    (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Aceh' LIMIT 1)
+      AND nama_makanan = 'Mie Aceh')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bali' LIMIT 1)
+      AND nama_makanan = 'Ayam Betutu')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Banten' LIMIT 1)
+      AND nama_makanan = 'Sate Bandeng')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bengkulu' LIMIT 1)
+      AND nama_makanan = 'Pendap')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'DI Yogyakarta' LIMIT 1)
+      AND nama_makanan = 'Gudeg')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Gorontalo' LIMIT 1)
+      AND nama_makanan IN ('Sate Balanga', 'Sayur Putungo'))
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kepulauan Riau' LIMIT 1)
+      AND nama_makanan = 'Gonggong')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Papua Barat' LIMIT 1)
+      AND nama_makanan = 'Ikan Bakar Manokwari')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Papua' LIMIT 1)
+      AND nama_makanan = 'Papeda')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Riau' LIMIT 1)
+      AND nama_makanan = 'Gulai Ikan Patin')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Barat' LIMIT 1)
+      AND nama_makanan = 'Jepa')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Tengah' LIMIT 1)
+      AND nama_makanan = 'Kaledo')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Tenggara' LIMIT 1)
+      AND nama_makanan = 'Sinonggi')
+  );
+
+UPDATE pakaian_adat
+SET gambar = 'assets/images/illustrations/pakaian-adat.svg'
+WHERE (gambar IS NULL OR TRIM(gambar) = '')
+  AND (
+    (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bali' LIMIT 1)
+      AND nama_pakaian = 'Payas Agung')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bengkulu' LIMIT 1)
+      AND nama_pakaian = 'Kain Besurek')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Gorontalo' LIMIT 1)
+      AND nama_pakaian = 'Paluwala/Makuta')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Jawa Barat' LIMIT 1)
+      AND nama_pakaian = 'Iket Sunda')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kalimantan Timur' LIMIT 1)
+      AND nama_pakaian = 'Miskat')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kalimantan Utara' LIMIT 1)
+      AND nama_pakaian = 'Baju Dayak Kalimantan Utara')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Lampung' LIMIT 1)
+      AND nama_pakaian = 'Baju Adat Lampung')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Maluku Utara' LIMIT 1)
+      AND nama_pakaian = 'Manteren Lamo')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Maluku' LIMIT 1)
+      AND nama_pakaian = 'Baju Cele')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Nusa Tenggara Timur' LIMIT 1)
+      AND nama_pakaian = 'Pakaian Adat Suku Sabu')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Barat' LIMIT 1)
+      AND nama_pakaian = 'Pattuqduq Towaine')
+  );
+
+UPDATE rumah_adat
+SET gambar = 'assets/images/illustrations/rumah-adat.svg'
+WHERE (gambar IS NULL OR TRIM(gambar) = '')
+  AND (
+    (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bali' LIMIT 1)
+      AND nama_rumah = 'Rumah Adat Bali')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kalimantan Tengah' LIMIT 1)
+      AND nama_rumah = 'Huma Gantung Buntoi')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Nusa Tenggara Timur' LIMIT 1)
+      AND nama_rumah = 'Uma Kelada')
+  );
+
+UPDATE tarian_daerah
+SET gambar = 'assets/images/illustrations/tarian-daerah.svg'
+WHERE (gambar IS NULL OR TRIM(gambar) = '')
+  AND (
+    (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Bengkulu' LIMIT 1)
+      AND nama_tarian = 'Tari Andun')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Gorontalo' LIMIT 1)
+      AND nama_tarian IN ('Dana-Dana', 'Molapi Saronde'))
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Kalimantan Utara' LIMIT 1)
+      AND nama_tarian = 'Tari Jepen')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Lampung' LIMIT 1)
+      AND nama_tarian = 'Tari Sembah')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Maluku Utara' LIMIT 1)
+      AND nama_tarian IN ('Tari Dengedenge', 'Tari Soya-Soya', 'Tari Tide-Tide'))
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Nusa Tenggara Timur' LIMIT 1)
+      AND nama_tarian = 'Tari Cerana')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Riau' LIMIT 1)
+      AND nama_tarian = 'Tari Zapin')
+    OR (id_provinsi = (SELECT id_provinsi FROM provinsi WHERE nama_provinsi = 'Sulawesi Selatan' LIMIT 1)
+      AND nama_tarian = 'Tari Kipas Pakkarena')
+  );
+
 COMMIT;

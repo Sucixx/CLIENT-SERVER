@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi makanan khas</title>
+  <desc id="desc">Ilustrasi hidangan tradisional Nusantara</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f2e8"/>
+      <stop offset="1" stop-color="#e5d8c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="42" fill="url(#bg)"/>
+  <circle cx="654" cy="118" r="66" fill="#d66b4e" opacity=".22"/>
+  <ellipse cx="400" cy="350" rx="246" ry="116" fill="#1b5a52"/>
+  <ellipse cx="400" cy="326" rx="220" ry="92" fill="#fffaf1"/>
+  <ellipse cx="400" cy="326" rx="172" ry="65" fill="#d66b4e"/>
+  <path d="M300 294c40-47 96-52 132-20 45-62 108-31 126 26-77 46-170 48-258-6z" fill="#f2d29a"/>
+  <path d="M310 352c66 46 132 46 198 0" fill="none" stroke="#8f3f31" stroke-width="14" stroke-linecap="round"/>
+  <path d="M396 172c-30-37 31-50 4-88m82 92c-30-37 31-50 4-88" fill="none" stroke="#1b5a52" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+  <text x="400" y="565" text-anchor="middle" fill="#1b5a52" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">ILUSTRASI MAKANAN KHAS</text>
+</svg>

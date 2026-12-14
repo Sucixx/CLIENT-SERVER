@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi alat musik</title>
+  <desc id="desc">Ilustrasi instrumen musik tradisional Nusantara</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf3e5"/>
+      <stop offset="1" stop-color="#e8d7bd"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="42" fill="url(#bg)"/>
+  <circle cx="138" cy="108" r="68" fill="#d66b4e" opacity=".18"/>
+  <g fill="#1b5a52">
+    <rect x="160" y="278" width="90" height="190" rx="45"/>
+    <rect x="265" y="238" width="90" height="230" rx="45"/>
+    <rect x="370" y="198" width="90" height="270" rx="45"/>
+    <rect x="475" y="238" width="90" height="230" rx="45"/>
+    <rect x="580" y="278" width="90" height="190" rx="45"/>
+  </g>
+  <g fill="#f2d29a">
+    <circle cx="205" cy="275" r="18"/>
+    <circle cx="310" cy="235" r="18"/>
+    <circle cx="415" cy="195" r="18"/>
+    <circle cx="520" cy="235" r="18"/>
+    <circle cx="625" cy="275" r="18"/>
+  </g>
+  <path d="M118 516h594" stroke="#d66b4e" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="565" text-anchor="middle" fill="#1b5a52" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">ILUSTRASI ALAT MUSIK</text>
+</svg>

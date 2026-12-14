@@ -58,6 +58,20 @@ Foto Mak Yong (Kepulauan Riau), Kariwari (Papua), dan Tifa dari Teluk Cenderawas
 
 Logo `images/logo-budaya-nusantara.svg` dibuat khusus untuk project ini.
 
+## Ilustrasi kategori
+
+Lima ilustrasi SVG berikut dibuat khusus untuk project ini dan digunakan hanya
+sebagai pengganti visual untuk entri budaya yang belum memiliki foto
+terverifikasi. Ilustrasi ini bukan foto objek yang sebenarnya.
+
+| Berkas lokal | Penggunaan |
+| --- | --- |
+| `images/illustrations/rumah-adat.svg` | Ilustrasi kategori rumah adat |
+| `images/illustrations/pakaian-adat.svg` | Ilustrasi kategori pakaian adat |
+| `images/illustrations/tarian-daerah.svg` | Ilustrasi kategori tarian daerah |
+| `images/illustrations/alat-musik.svg` | Ilustrasi kategori alat musik |
+| `images/illustrations/makanan-khas.svg` | Ilustrasi kategori makanan khas |
+
 Atribusi untuk foto lokal entri budaya yang diunduh dari Wikimedia Commons tercatat di [CREDITS-foto-otomatis.md](./CREDITS-foto-otomatis.md).
 
 ## Siluet provinsi

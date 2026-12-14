@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi tarian daerah</title>
+  <desc id="desc">Ilustrasi gerak tari tradisional Nusantara</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaf4f1"/>
+      <stop offset="1" stop-color="#cfe2dc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="42" fill="url(#bg)"/>
+  <circle cx="650" cy="115" r="70" fill="#e27454" opacity=".25"/>
+  <g fill="none" stroke="#1b5a52" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="400" cy="188" r="36"/>
+    <path d="M400 224v145m0-100-88 78m88-78 88 78M400 369l-74 120m74-120 74 120"/>
+  </g>
+  <path d="M272 286c84 36 172 36 256 0l-44 102H316z" fill="#d66b4e"/>
+  <path d="M330 305c46 30 94 30 140 0l-22 78H352z" fill="#f2d29a"/>
+  <path d="M285 475c76-28 154-28 230 0" stroke="#d66b4e" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="565" text-anchor="middle" fill="#1b5a52" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">ILUSTRASI TARIAN DAERAH</text>
+</svg>
