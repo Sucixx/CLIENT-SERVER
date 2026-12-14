@@ -1,3 +1,8 @@
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
 /*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
 /*!40103 SET TIME_ZONE='+00:00' */;
 /*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
@@ -61,10 +66,10 @@ CREATE TABLE `foto_cagar_budaya` (
   PRIMARY KEY (`id`),
   KEY `fk_foto_cagar_budaya` (`cagar_budaya_id`),
   CONSTRAINT `fk_foto_cagar_budaya` FOREIGN KEY (`cagar_budaya_id`) REFERENCES `cagar_budaya` (`id`) ON DELETE CASCADE ON UPDATE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
-INSERT INTO `foto_cagar_budaya` (`id`, `cagar_budaya_id`, `nama_file`, `keterangan`, `sumber_foto`, `fotografer`, `lisensi`, `created_at`) VALUES (1,1,'assets/images/cagar-budaya/borobudur-northwest-view-905aec75d7af12e2.jpg','Borobudur temple view from northwest plateau, Central Java, Indonesia.','https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg','Gunawan Kartapranata','Public domain','2026-12-03 05:43:46'),(2,2,'assets/images/cagar-budaya/benteng-otanaha-hendrik-saleh.jpg','Benteng Otanaha','https://commons.wikimedia.org/wiki/File:Benteng_Otanaha.jpg','Hendrik Saleh','CC BY-SA 4.0','2026-12-04 02:38:46'),(3,3,'assets/images/cagar-budaya/benteng-ulupahu-hendrik-saleh.jpg','Benteng Ulupahu','https://commons.wikimedia.org/wiki/File:Benteng_Ulupahu.jpg','Hendrik Saleh','CC BY-SA 4.0','2026-12-04 02:38:46');
+INSERT INTO `foto_cagar_budaya` (`id`, `cagar_budaya_id`, `nama_file`, `keterangan`, `sumber_foto`, `fotografer`, `lisensi`, `created_at`) VALUES (1,1,'assets/images/cagar-budaya/borobudur-northwest-view-905aec75d7af12e2.jpg','Borobudur temple view from northwest plateau, Central Java, Indonesia.','https://commons.wikimedia.org/wiki/File:Borobudur-Nothwest-view.jpg','Gunawan Kartapranata','Public domain','2026-12-03 05:43:46'),(2,2,'assets/images/cagar-budaya/benteng-otanaha-hendrik-saleh.jpg','Benteng Otanaha','https://commons.wikimedia.org/wiki/File:Benteng_Otanaha.jpg','Hendrik Saleh','CC BY-SA 4.0','2026-12-04 02:38:46'),(3,3,'assets/images/cagar-budaya/benteng-ulupahu-hendrik-saleh.jpg','Benteng Ulupahu','https://commons.wikimedia.org/wiki/File:Benteng_Ulupahu.jpg','Hendrik Saleh','CC BY-SA 4.0','2026-12-04 02:38:46'),(4,4,'assets/images/cagar-budaya/benteng-marlborough-bengkulu.jpg','Benteng Marlborough, Bengkulu','https://commons.wikimedia.org/wiki/File:Benteng_Marlborough_Bengkulu,_Indonesia.jpg','Senaa09','CC BY-SA 4.0','2026-12-14 16:06:23'),(5,5,'assets/images/cagar-budaya/benteng-indrapatra-aceh.jpg','Benteng Indrapatra, Aceh','https://commons.wikimedia.org/wiki/File:Indra_Patra_Fortress.jpg','Si Gam','CC BY-SA 4.0','2026-12-14 16:06:23'),(6,6,'assets/images/cagar-budaya/benteng-speelwijk-banten.jpg','Benteng Speelwijk, Banten','https://commons.wikimedia.org/wiki/File:Benteng_Speelwijk_03.jpg','Arif Permana Putra','CC BY-SA 4.0','2026-12-14 16:06:23'),(7,7,'assets/images/cagar-budaya/museum-fatahillah-dki-jakarta.jpg','Museum Fatahillah, DKI Jakarta','https://commons.wikimedia.org/wiki/File:Museum_Fatahillah_2.jpg','Irvan Cahyo N','CC BY-SA 4.0','2026-12-14 16:06:23'),(8,8,'assets/images/cagar-budaya/candi-barong-di-yogyakarta.jpg','Candi Barong, DI Yogyakarta','https://commons.wikimedia.org/wiki/File:Barong_Temple_(2009).jpg','井上 光','Public domain','2026-12-14 16:06:23'),(9,9,'assets/images/cagar-budaya/pesanggrahan-ambarukmo-di-yogyakarta.jpg','Pesanggrahan Ambarrukmo, DI Yogyakarta','https://commons.wikimedia.org/wiki/File:Pesanggrahan_Ambarrukmo.jpg','RaFaDa20631','CC BY-SA 4.0','2026-12-14 16:06:23'),(10,10,'assets/images/cagar-budaya/istana-gunung-tabur-kalimantan-timur.jpg','Istana Kesultanan Gunung Tabur, Kalimantan Timur','https://commons.wikimedia.org/wiki/File:Kesultanangunungtabur2.JPG','A. Rahman (Ezagren)','GFDL','2026-12-14 16:06:23'),(11,12,'assets/images/cagar-budaya/gedongsongo-jawa-tengah.jpg','Kompleks Percandian Gedongsongo, Jawa Tengah','https://commons.wikimedia.org/wiki/File:Candi_Gedongsongo.jpg','Endu Bayu','CC BY-SA 4.0','2026-12-14 16:06:23');
 /*!40101 SET @saved_cs_client     = @@character_set_client */;
 /*!40101 SET character_set_client = utf8 */;
 CREATE TABLE `login` (
@@ -179,5 +184,8 @@ INSERT INTO `tarian_daerah` (`id_tarian`, `id_provinsi`, `nama_tarian`, `deskrip
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
 /*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
 /*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 

@@ -7,7 +7,7 @@
 
 ## Pembaruan status setelah pengayaan
 
-Status berikut diverifikasi ulang setelah 17 path gambar kategori dilengkapi dan entri Tandako ditambahkan untuk Gorontalo, 25 entri budaya bergambar ditambahkan di 17 provinsi, lalu 14 foto berlisensi ditautkan ke entri yang sebelumnya belum memiliki gambar. Matriks dan rincian audit awal di bawah tetap merupakan **snapshot sebelum batch pengayaan**, bukan kondisi terbaru.
+Status berikut diverifikasi ulang setelah 17 path gambar kategori dilengkapi dan entri Tandako ditambahkan untuk Gorontalo, 25 entri budaya bergambar ditambahkan di 17 provinsi, lalu 14 foto berlisensi ditautkan ke entri yang sebelumnya belum memiliki gambar. Foto cagar budaya kemudian dilengkapi untuk delapan objek; satu objek, Bekas Tangga 12 (Lokasi), masih belum memiliki foto yang dapat diverifikasi. Matriks dan rincian audit awal di bawah tetap merupakan **snapshot sebelum batch pengayaan**, bukan kondisi terbaru.
 
 | Komponen | Entri saat ini | Entri dengan gambar yang lolos validasi tampilan | Path kosong | Path rusak/ditolak | Provinsi ≥1 gambar valid | Provinsi tanpa gambar valid |
 |---|---:|---:|---:|---:|---:|---:|
@@ -17,11 +17,11 @@ Status berikut diverifikasi ulang setelah 17 path gambar kategori dilengkapi dan
 | Alat musik | 26 | 11 | 15 | 0 | 11 | 27 |
 | Makanan khas | 33 | 19 | 14 | 0 | 15 | 23 |
 | **Lima kategori** | **120** | **66** | **54** | **0** | — | — |
-| Cagar budaya | 12 objek | 2 foto lolos validasi di 1 provinsi | 9 objek tanpa baris foto | 1 foto ditolak oleh validasi tampilan | 1 | 37 |
+| Cagar budaya | 12 objek | 10 foto lolos validasi di 8 provinsi | 1 objek tanpa baris foto | 1 foto ditolak oleh validasi tampilan | 8 | 30 |
 
-Secara keseluruhan masih ada **166 dari 228 kombinasi provinsi-komponen** yang belum memenuhi syarat minimal satu entri dengan gambar valid. Saat ini Gorontalo satu-satunya provinsi yang memenuhi keenam komponen sekaligus. Selain 25 entri bergambar yang ditambahkan pada batch sebelumnya, 14 foto baru kini ditautkan ke entri yang sudah ada: Rumah adat di Jawa Tengah, Kalimantan Barat, Kalimantan Utara, Lampung, Maluku, Maluku Utara, Nusa Tenggara Barat, Papua Pegunungan, Sulawesi Selatan, dan Sumatera Utara; Pakaian adat di Sulawesi Selatan; serta Alat musik di Bali, Banten, dan Bengkulu. Sumber dan status penggunaan dicatat di [ASSET_SOURCES.csv](./ASSET_SOURCES.csv); kredit foto tercatat di [assets/CREDITS-foto-otomatis.md](./assets/CREDITS-foto-otomatis.md).
+Secara keseluruhan masih ada **166 dari 228 kombinasi provinsi-komponen** yang belum memenuhi syarat minimal satu entri dengan gambar valid. Saat ini Gorontalo satu-satunya provinsi yang memenuhi keenam komponen sekaligus. Selain 25 entri bergambar yang ditambahkan pada batch sebelumnya, 14 foto baru kini ditautkan ke entri yang sudah ada: Rumah adat di Jawa Tengah, Kalimantan Barat, Kalimantan Utara, Lampung, Maluku, Maluku Utara, Nusa Tenggara Barat, Papua Pegunungan, Sulawesi Selatan, dan Sumatera Utara; Pakaian adat di Sulawesi Selatan; serta Alat musik di Bali, Banten, dan Bengkulu. Delapan foto cagar budaya terverifikasi juga ditambahkan untuk Benteng Marlborough, Benteng Indrapatra, Benteng Speelwijk, Museum Fatahillah, Candi Barong, Kompleks Pesanggrahan Ambarukmo, Istana Gunung Tabur, dan Kompleks Percandian Gedongsongo. Sumber dan status penggunaan dicatat di [ASSET_SOURCES.csv](./ASSET_SOURCES.csv); kredit foto tercatat di [assets/CREDITS.md](./assets/CREDITS.md) dan [assets/CREDITS-foto-otomatis.md](./assets/CREDITS-foto-otomatis.md).
 
-Catatan cagar budaya: ada tiga baris foto tertaut; dua file Gorontalo lolos validasi tampilan. Path foto Borobudur ada secara lokal, tetapi sengaja ditolak oleh validasi tampilan proyek sampai sumbernya ditinjau/diizinkan. Sembilan objek lainnya belum mempunyai baris foto tertaut.
+Catatan cagar budaya: ada sebelas baris foto tertaut. Sepuluh file lolos validasi tampilan; satu path foto Borobudur sengaja ditolak oleh validasi tampilan proyek sampai sumbernya ditinjau/diizinkan. Hanya Bekas Tangga 12 (Lokasi) yang belum mempunyai baris foto tertaut karena foto yang dapat diverifikasi belum ditemukan.
 
 ### Pemeriksaan kecocokan foto tertaut
 
@@ -212,15 +212,23 @@ Kolom provinsi pada `cagar_budaya` dicocokkan dengan `provinsi.nama_provinsi`; f
 - Kalimantan Timur — Istana Gunung Tabur
 - Kepulauan Riau — Bekas Tangga 12 (Lokasi)
 
-**Foto cagar budaya yang tertaut dan file lokalnya ditemukan (3):**
+**Foto cagar budaya yang tertaut dan file lokalnya ditemukan (11):**
 
 | Provinsi | Objek | `nama_file` |
 |---|---|---|
 | Gorontalo | Benteng Otanaha | `assets/images/cagar-budaya/benteng-otanaha-hendrik-saleh.jpg` |
 | Gorontalo | Benteng Ulupahu | `assets/images/cagar-budaya/benteng-ulupahu-hendrik-saleh.jpg` |
 | Jawa Tengah | Borobudur Temple Compounds | `assets/images/cagar-budaya/borobudur-northwest-view-905aec75d7af12e2.jpg` |
+| Bengkulu | Benteng Marlborough | `assets/images/cagar-budaya/benteng-marlborough-bengkulu.jpg` |
+| Aceh | Benteng Indrapatra | `assets/images/cagar-budaya/benteng-indrapatra-aceh.jpg` |
+| Banten | Benteng Speelwijk | `assets/images/cagar-budaya/benteng-speelwijk-banten.jpg` |
+| DKI Jakarta | Museum Fatahillah | `assets/images/cagar-budaya/museum-fatahillah-dki-jakarta.jpg` |
+| DI Yogyakarta | Candi Barong | `assets/images/cagar-budaya/candi-barong-di-yogyakarta.jpg` |
+| DI Yogyakarta | Kompleks Pesanggrahan Ambarukmo | `assets/images/cagar-budaya/pesanggrahan-ambarukmo-di-yogyakarta.jpg` |
+| Kalimantan Timur | Istana Gunung Tabur | `assets/images/cagar-budaya/istana-gunung-tabur-kalimantan-timur.jpg` |
+| Jawa Tengah | Kompleks Percandian Gedongsongo | `assets/images/cagar-budaya/gedongsongo-jawa-tengah.jpg` |
 
-29 provinsi belum memiliki entri `cagar_budaya`; tujuh provinsi memiliki objek tetapi tidak memiliki foto tertaut; dua provinsi memiliki setidaknya satu foto valid tertaut.
+29 provinsi belum memiliki entri `cagar_budaya`; satu objek tersisa tanpa foto; delapan provinsi memiliki setidaknya satu foto valid tertaut.
 
 ## Entri dengan file gambar valid pada lima kategori (snapshot audit awal)
 
@@ -238,4 +246,4 @@ Semua sembilan path valid untuk lima kategori berada di data Gorontalo.
 | Makanan khas | Perkedel Nike | `assets/images/budaya/gorontalo/perkedel-nike.jpg` |
 | Makanan khas | Binte Biluhuta | `assets/images/budaya/gorontalo/binte-biluhuta.jpg` |
 
-**Catatan batas audit awal:** file aset yang ada di folder tetapi tidak direferensikan oleh baris data tidak dihitung sebagai gambar valid untuk entri. Tabel “Entri dengan file gambar valid” di atas juga berasal dari snapshot awal; gunakan tabel “Pembaruan status setelah pengayaan” untuk cakupan terkini. Tidak ada berkas aplikasi atau dump SQL yang diubah. Perubahan data mencakup pengisian path gambar untuk 17 entri yang sudah ada, penambahan entri Tandako, serta batch 25 entri budaya dengan foto berlisensi dan kredit tercatat. Kategori cagar budaya belum dilengkapi untuk 37 provinsi karena data foto/registri yang cukup tepercaya belum tersedia.
+**Catatan batas audit awal:** file aset yang ada di folder tetapi tidak direferensikan oleh baris data tidak dihitung sebagai gambar valid untuk entri. Tabel “Entri dengan file gambar valid” di atas juga berasal dari snapshot awal; gunakan tabel “Pembaruan status setelah pengayaan” untuk cakupan terkini. Perubahan data mencakup pengisian path gambar untuk 17 entri yang sudah ada, penambahan entri Tandako, batch 25 entri budaya dengan foto berlisensi dan kredit tercatat, serta delapan foto cagar budaya terverifikasi. Cagar budaya masih memiliki satu objek tanpa foto yang dapat diverifikasi.

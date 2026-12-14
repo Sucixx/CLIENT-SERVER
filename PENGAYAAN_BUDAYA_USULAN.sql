@@ -259,4 +259,86 @@ WHERE (gambar IS NULL OR TRIM(gambar) = '')
       AND nama_tarian = 'Tari Kipas Pakkarena')
   );
 
+-- Attach verified photos to cagar budaya records that previously had none.
+-- Inserts are guarded so this file can be run again safely.
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 4, 'assets/images/cagar-budaya/benteng-marlborough-bengkulu.jpg',
+       'Benteng Marlborough, Bengkulu',
+       'https://commons.wikimedia.org/wiki/File:Benteng_Marlborough_Bengkulu,_Indonesia.jpg',
+       'Senaa09', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 4
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 5, 'assets/images/cagar-budaya/benteng-indrapatra-aceh.jpg',
+       'Benteng Indrapatra, Aceh',
+       'https://commons.wikimedia.org/wiki/File:Indra_Patra_Fortress.jpg',
+       'Si Gam', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 5
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 6, 'assets/images/cagar-budaya/benteng-speelwijk-banten.jpg',
+       'Benteng Speelwijk, Banten',
+       'https://commons.wikimedia.org/wiki/File:Benteng_Speelwijk_03.jpg',
+       'Arif Permana Putra', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 6
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 7, 'assets/images/cagar-budaya/museum-fatahillah-dki-jakarta.jpg',
+       'Museum Fatahillah, DKI Jakarta',
+       'https://commons.wikimedia.org/wiki/File:Museum_Fatahillah_2.jpg',
+       'Irvan Cahyo N', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 7
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 8, 'assets/images/cagar-budaya/candi-barong-di-yogyakarta.jpg',
+       'Candi Barong, DI Yogyakarta',
+       'https://commons.wikimedia.org/wiki/File:Barong_Temple_(2009).jpg',
+       '井上 光', 'Public domain'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 8
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 9, 'assets/images/cagar-budaya/pesanggrahan-ambarukmo-di-yogyakarta.jpg',
+       'Pesanggrahan Ambarrukmo, DI Yogyakarta',
+       'https://commons.wikimedia.org/wiki/File:Pesanggrahan_Ambarrukmo.jpg',
+       'RaFaDa20631', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 9
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 10, 'assets/images/cagar-budaya/istana-gunung-tabur-kalimantan-timur.jpg',
+       'Istana Kesultanan Gunung Tabur, Kalimantan Timur',
+       'https://commons.wikimedia.org/wiki/File:Kesultanangunungtabur2.JPG',
+       'A. Rahman (Ezagren)', 'GFDL'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 10
+);
+
+INSERT INTO foto_cagar_budaya
+  (cagar_budaya_id, nama_file, keterangan, sumber_foto, fotografer, lisensi)
+SELECT 12, 'assets/images/cagar-budaya/gedongsongo-jawa-tengah.jpg',
+       'Kompleks Percandian Gedongsongo, Jawa Tengah',
+       'https://commons.wikimedia.org/wiki/File:Candi_Gedongsongo.jpg',
+       'Endu Bayu', 'CC BY-SA 4.0'
+WHERE NOT EXISTS (
+  SELECT 1 FROM foto_cagar_budaya WHERE cagar_budaya_id = 12
+);
+
 COMMIT;
