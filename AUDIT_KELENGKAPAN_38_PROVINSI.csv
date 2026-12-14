@@ -1,0 +1,39 @@
+id_provinsi,provinsi,ibu_kota,ibu_kota_geografi_sejarah_terisi,pakaian_adat,rumah_adat,tarian,alat_musik,makanan,cagar_budaya,foto_objek_terhubung,foto_utama_lokal_terverifikasi
+1,Aceh,Banda Aceh,Ya,0,0,1,0,1,1,0,Ya
+2,Bali,Denpasar,Ya,1,1,1,1,1,0,0,Ya
+3,Banten,Serang,Ya,0,0,0,1,1,1,0,Ya
+4,Bengkulu,Bengkulu,Ya,1,1,1,1,1,1,0,Ya
+5,DI Yogyakarta,Yogyakarta,Ya,0,0,1,0,1,2,0,Ya
+6,DKI Jakarta,Jakarta,Ya,0,0,0,0,1,1,0,Ya
+7,Gorontalo,Kota Gorontalo,Ya,3,1,2,3,7,2,9,Ya
+8,Jambi,Jambi,Ya,0,0,0,1,0,0,0,Ya
+9,Jawa Barat,Bandung,Ya,1,0,1,2,0,0,0,Ya
+10,Jawa Tengah,Semarang,Ya,0,1,0,0,1,2,0,Ya
+11,Jawa Timur,Surabaya,Ya,0,0,0,0,1,0,0,Ya
+12,Kalimantan Barat,Pontianak,Ya,0,1,0,0,0,0,0,Tidak
+13,Kalimantan Selatan,Banjarbaru,Ya,0,1,0,0,0,0,0,Ya
+14,Kalimantan Tengah,Palangka Raya,Ya,0,1,0,0,0,0,0,Tidak
+15,Kalimantan Timur,Samarinda,Ya,1,0,0,0,0,1,0,Tidak
+16,Kalimantan Utara,Tanjung Selor,Ya,1,1,1,1,0,0,0,Tidak
+17,Kepulauan Bangka Belitung,Pangkalpinang,Ya,0,0,0,1,0,0,0,Ya
+18,Kepulauan Riau,Tanjungpinang,Ya,0,0,0,0,1,1,0,Tidak
+19,Lampung,Bandar Lampung,Ya,1,1,1,1,0,0,0,Ya
+20,Maluku,Ambon,Ya,1,1,0,0,0,0,0,Tidak
+21,Maluku Utara,Sofifi,Ya,1,1,3,2,0,0,0,Ya
+22,Nusa Tenggara Barat,Mataram,Ya,0,1,0,0,0,0,0,Tidak
+23,Nusa Tenggara Timur,Kupang,Ya,1,1,1,1,0,0,0,Tidak
+24,Papua,Jayapura,Ya,0,0,0,0,1,0,0,Tidak
+25,Papua Barat,Manokwari,Ya,0,0,0,0,1,0,0,Ya
+26,Papua Barat Daya,Sorong,Ya,0,0,0,1,0,0,0,Tidak
+27,Papua Pegunungan,Wamena,Ya,0,1,0,0,0,0,0,Ya
+28,Papua Selatan,Merauke,Ya,0,0,0,0,0,0,0,Ya
+29,Papua Tengah,Nabire,Ya,0,0,0,0,0,0,0,Tidak
+30,Riau,Pekanbaru,Ya,0,0,1,1,1,0,0,Tidak
+31,Sulawesi Barat,Mamuju,Ya,1,0,0,0,1,0,0,Tidak
+32,Sulawesi Selatan,Makassar,Ya,1,1,1,1,1,0,0,Ya
+33,Sulawesi Tengah,Palu,Ya,0,0,0,0,1,0,0,Tidak
+34,Sulawesi Tenggara,Kendari,Ya,0,0,0,0,1,0,0,Tidak
+35,Sulawesi Utara,Manado,Ya,0,0,0,1,0,0,0,Ya
+36,Sumatera Barat,Padang,Ya,0,1,1,0,1,0,0,Ya
+37,Sumatera Selatan,Palembang,Ya,0,1,0,0,0,0,0,Ya
+38,Sumatera Utara,Medan,Ya,0,1,1,1,1,0,0,Ya

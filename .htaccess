@@ -1,0 +1,4 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^index\.html$ index_gate.php [END,QSA]
+RewriteRule ^$ index_gate.php [END,QSA]

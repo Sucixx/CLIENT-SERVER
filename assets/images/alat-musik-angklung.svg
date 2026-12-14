@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="320" y1="0" x2="320" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7EDDA"/><stop offset="1" stop-color="#B2C7A1"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="173" y1="88" x2="479" y2="347" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9B76D"/><stop offset=".5" stop-color="#AB8147"/><stop offset="1" stop-color="#795736"/>
+    </linearGradient>
+    <pattern id="grain" width="15" height="28" patternUnits="userSpaceOnUse">
+      <path d="M4 0v28m8-28v28" stroke="#F2D693" stroke-opacity=".28" stroke-width="1.5"/>
+      <path d="M0 10h15m-15 9h15" stroke="#62492E" stroke-opacity=".2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="420" rx="18" fill="url(#bg)"/>
+  <circle cx="105" cy="89" r="44" fill="#F6E8C2" fill-opacity=".7"/>
+  <path d="M0 330c103-41 211-35 318 0s212 34 322-3v93H0v-90Z" fill="#67805C" fill-opacity=".48"/>
+  <path d="M77 353h486" stroke="#7C5A39" stroke-width="12" stroke-linecap="round"/>
+  <path d="M124 351V125c0-14 8-22 20-22s20 8 20 22v226m-40-186h40" stroke="url(#bamboo)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M124 351V125c0-14 8-22 20-22s20 8 20 22v226m-40-186h40" stroke="url(#grain)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M203 351V91c0-15 9-23 21-23s21 8 21 23v260m-42-221h42" stroke="url(#bamboo)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M203 351V91c0-15 9-23 21-23s21 8 21 23v260m-42-221h42" stroke="url(#grain)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 351V145c0-15 9-23 21-23s21 8 21 23v206m-42-165h42" stroke="url(#bamboo)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M286 351V145c0-15 9-23 21-23s21 8 21 23v206m-42-165h42" stroke="url(#grain)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M370 351V104c0-14 8-22 20-22s20 8 20 22v247m-40-188h40" stroke="url(#bamboo)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M370 351V104c0-14 8-22 20-22s20 8 20 22v247m-40-188h40" stroke="url(#grain)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M454 351V160c0-14 8-22 20-22s20 8 20 22v191m-40-132h40" stroke="url(#bamboo)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M454 351V160c0-14 8-22 20-22s20 8 20 22v191m-40-132h40" stroke="url(#grain)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102 222h391M101 309h393" stroke="#755536" stroke-width="13" stroke-linecap="round"/>
+  <path d="M102 218h391m-391 87h393" stroke="#E4C37A" stroke-width="4" stroke-linecap="round"/>
+  <path d="m110 353 45-58m-45 58 78-87m-16 87 88-87m-25 87 93-87m-24 87 97-87m-26 87 90-87" stroke="#906B3E" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="126" cy="219" r="5" fill="#F4DEA7"/><circle cx="471" cy="219" r="5" fill="#F4DEA7"/>
+  <path d="M526 143c18-18 37-18 55 0m-27-30v75m-24-49 24 23 24-23" stroke="#55704D" stroke-opacity=".65" stroke-width="4" stroke-linecap="round"/>
+  <path d="M543 172c-4 16-4 30 0 42" stroke="#55704D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M80 114c17-17 34-17 51 0m-25-23v48m-21-32 21 21 21-21" stroke="#55704D" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+</svg>

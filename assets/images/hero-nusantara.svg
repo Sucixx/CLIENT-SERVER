@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="550" y1="0" x2="550" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8E7C8"/>
+      <stop offset=".58" stop-color="#E9B985"/>
+      <stop offset="1" stop-color="#A55B42"/>
+    </linearGradient>
+    <linearGradient id="water" x1="550" y1="420" x2="550" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A9674E"/>
+      <stop offset="1" stop-color="#563D3A"/>
+    </linearGradient>
+    <linearGradient id="temple" x1="344" y1="270" x2="652" y2="594" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7A663"/>
+      <stop offset="1" stop-color="#845037"/>
+    </linearGradient>
+    <pattern id="sun-pattern" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M21 2 25 17 40 21 25 25 21 40 17 25 2 21 17 17 21 2Z" fill="#FFF2D6" fill-opacity=".12"/>
+    </pattern>
+    <pattern id="batik-wave" width="48" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 15c8-10 16-10 24 0s16 10 24 0M-24 30c8-10 16-10 24 0s16 10 24 0 16-10 24 0 16 10 24 0" stroke="#F1C982" stroke-opacity=".3" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1100" height="760" rx="26" fill="url(#sky)"/>
+  <circle cx="785" cy="176" r="122" fill="#FBE8BF" fill-opacity=".78"/>
+  <circle cx="785" cy="176" r="160" fill="url(#sun-pattern)"/>
+  <path d="M0 409 95 324l71 62 112-139 107 141 82-85 112 112 110-164 92 133 102-94 114 112 105-65v323H0V409Z" fill="#8D6657" fill-opacity=".68"/>
+  <path d="m0 475 110-91 98 99 133-140 97 120 102-88 118 101 105-137 104 119 95-71 138 104v269H0V475Z" fill="#745446" fill-opacity=".83"/>
+  <path d="M0 474c125-24 210 25 336 3 114-20 177-65 294-48 141 20 244 77 470 32v299H0V474Z" fill="url(#water)"/>
+  <path d="M0 486c132-24 207 25 338 1 124-23 182-65 299-47 145 22 242 75 463 31v289H0V486Z" fill="url(#batik-wave)"/>
+  <path d="M0 603c167-29 273 18 416-4 178-27 279-50 422-13 107 28 182 27 262 7v167H0V603Z" fill="#4F3A38" fill-opacity=".66"/>
+  <path d="M49 512c12-90 9-151-8-208m7 31c-24-25-37-52-39-79 32 13 51 35 58 66m-26 13c-22-21-46-34-72-38 12 31 34 50 62 57m32-8c8-30 27-54 57-73-1 35-16 63-44 82" stroke="#514034" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M86 547c-9-67-2-115 19-161m-8 22c-20-17-31-39-34-66 26 10 44 26 53 50m-28 15c-19-15-41-22-66-22 12 23 31 37 56 42m35-14c10-24 29-42 57-53-5 28-21 49-46 64" stroke="#6B4938" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="url(#temple)" stroke="#754A34" stroke-width="5" stroke-linejoin="round">
+    <path d="M337 557h351l-23 38H360l-23-38Z"/>
+    <path d="M367 518h291l-19 39H386l-19-39Z"/>
+    <path d="M391 476h242l-19 42H410l-19-42Z"/>
+    <path d="M414 433h196l-18 43H432l-18-43Z"/>
+    <path d="M436 389h151l-19 44H455l-19-44Z"/>
+    <path d="M459 345h105l-18 44h-69l-18-44Z"/>
+    <path d="M481 300h61l-11 45h-39l-11-45Z"/>
+    <path d="M511 244c-31 13-38 35-30 58h61c8-23 1-45-31-58Z"/>
+    <path d="M511 208c-22 9-27 24-21 39h42c6-15 1-30-21-39Z"/>
+    <path d="M511 177c-14 6-17 16-13 26h26c4-10 1-20-13-26Z"/>
+  </g>
+  <g fill="#4E392D">
+    <path d="M385 515h22v42h-22zM431 473h22v45h-22zM475 430h22v46h-22zM520 387h22v46h-22zM563 343h21v46h-21z"/>
+  </g>
+  <g fill="#F4D59E">
+    <circle cx="373" cy="535" r="4"/><circle cx="680" cy="535" r="4"/><circle cx="400" cy="496" r="4"/><circle cx="646" cy="496" r="4"/><circle cx="426" cy="455" r="4"/><circle cx="617" cy="455" r="4"/>
+  </g>
+  <g fill="#583E31" opacity=".8">
+    <path d="M840 517v-72l18-24 18 24v72h-36Z"/>
+    <path d="m826 445 32-37 32 37h-64Z"/>
+    <path d="M823 518h70v15h-70z"/>
+    <path d="M838 476h14v22h-14zM864 476h14v22h-14z"/>
+  </g>
+  <g stroke="#F8DFAF" stroke-opacity=".42" stroke-width="2">
+    <path d="M119 649c79-14 130 14 204 0m-147 30c63-12 101 11 161 0m-16 27c54-9 85 8 135 0"/>
+    <path d="M721 621c63-10 106 12 170 0m-130 28c72-12 116 11 184 0m-88 29c55-8 87 9 139 0"/>
+  </g>
+  <g fill="#F7E5C5" fill-opacity=".72">
+    <path d="M174 193c6-9 12-9 18 0-6 9-12 9-18 0Zm54-38c6-9 12-9 18 0-6 9-12 9-18 0Zm616 100c6-9 12-9 18 0-6 9-12 9-18 0Zm59-71c6-9 12-9 18 0-6 9-12 9-18 0Z"/>
+  </g>
+</svg>
