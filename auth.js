@@ -67,6 +67,22 @@ if (regionSelects.every(Boolean)) {
         regionSelects[index].replaceChildren(new Option(placeholders[index], ''));
     }
 
+    function loadNextRegion(index) {
+        if (index >= regionSelects.length - 1) {
+            return;
+        }
+
+        const selectedOption = regionSelects[index].selectedOptions[0];
+        const selectedId = selectedOption && selectedOption.dataset.regionId;
+        if (!selectedId) {
+            return;
+        }
+
+        const endpointNames = ['regencies', 'districts', 'villages'];
+        const endpoint = `${regionApiBase}/${endpointNames[index]}/${encodeURIComponent(selectedId)}.json`;
+        loadRegion(index + 1, endpoint);
+    }
+
     async function loadRegion(index, url) {
         const previousController = controllers.get(index);
         if (previousController) {
@@ -104,6 +120,10 @@ if (regionSelects.every(Boolean)) {
             regionStatus.textContent = items.length
                 ? `${items.length} pilihan tersedia.`
                 : 'Tidak ada data wilayah untuk pilihan ini.';
+
+            if (regionSelects[index].value !== '') {
+                loadNextRegion(index);
+            }
         } catch (error) {
             if (error.name === 'AbortError') {
                 return;
@@ -138,19 +158,12 @@ if (regionSelects.every(Boolean)) {
                 resetRegion(childIndex);
             }
 
-            const selectedOption = select.selectedOptions[0];
-            const selectedId = selectedOption && selectedOption.dataset.regionId;
-            if (!selectedId) {
+            if (!select.value) {
                 regionStatus.textContent = 'Pilih wilayah untuk melanjutkan.';
                 return;
             }
 
-            if (index < regionSelects.length - 1) {
-                const nextIndex = index + 1;
-                const endpointNames = ['regencies', 'districts', 'villages'];
-                const endpoint = `${regionApiBase}/${endpointNames[index]}/${encodeURIComponent(selectedId)}.json`;
-                loadRegion(nextIndex, endpoint);
-            }
+            loadNextRegion(index);
         });
     });
 

@@ -232,24 +232,36 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <input id="search-provinsi" class="region-search" type="search" placeholder="Cari provinsi..." aria-label="Cari provinsi" disabled>
                 <select id="provinsi" name="provinsi" autocomplete="address-level1" required disabled>
                     <option value="">Pilih provinsi</option>
+                    <?php if ($province !== ''): ?>
+                        <option value="<?= escape_html($province) ?>" selected><?= escape_html($province) ?></option>
+                    <?php endif; ?>
                 </select>
 
                 <label for="kabupaten_kota">Kabupaten/Kota</label>
                 <input id="search-kabupaten_kota" class="region-search" type="search" placeholder="Cari kabupaten/kota..." aria-label="Cari kabupaten atau kota" disabled>
                 <select id="kabupaten_kota" name="kabupaten_kota" autocomplete="address-level2" required disabled>
                     <option value="">Pilih kabupaten/kota</option>
+                    <?php if ($regency !== ''): ?>
+                        <option value="<?= escape_html($regency) ?>" selected><?= escape_html($regency) ?></option>
+                    <?php endif; ?>
                 </select>
 
                 <label for="kecamatan">Kecamatan</label>
                 <input id="search-kecamatan" class="region-search" type="search" placeholder="Cari kecamatan..." aria-label="Cari kecamatan" disabled>
                 <select id="kecamatan" name="kecamatan" required disabled>
                     <option value="">Pilih kecamatan</option>
+                    <?php if ($district !== ''): ?>
+                        <option value="<?= escape_html($district) ?>" selected><?= escape_html($district) ?></option>
+                    <?php endif; ?>
                 </select>
 
                 <label for="desa_kelurahan">Desa/Kelurahan</label>
                 <input id="search-desa_kelurahan" class="region-search" type="search" placeholder="Cari desa/kelurahan..." aria-label="Cari desa atau kelurahan" disabled>
                 <select id="desa_kelurahan" name="desa_kelurahan" required disabled>
                     <option value="">Pilih desa/kelurahan</option>
+                    <?php if ($village !== ''): ?>
+                        <option value="<?= escape_html($village) ?>" selected><?= escape_html($village) ?></option>
+                    <?php endif; ?>
                 </select>
 
                 <label for="password">Password</label>
